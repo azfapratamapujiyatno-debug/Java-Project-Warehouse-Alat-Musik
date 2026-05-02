@@ -1,0 +1,26 @@
+# Build directories
+target/
+out/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+*.jar
+!lib/*.jar
+
+# Compiled files
+*.class
+*.pyc
+
+# Logs
+*.log
