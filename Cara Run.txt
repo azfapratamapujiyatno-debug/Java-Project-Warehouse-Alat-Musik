@@ -1,0 +1,1 @@
+mvn -DskipTests clean compile; java -cp "target/classes;lib/*" com.projectwarehouse.ui.InstrumentForm
